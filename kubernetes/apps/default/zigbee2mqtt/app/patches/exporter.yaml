@@ -10,7 +10,7 @@ spec:
     additionalContainers:
       exporter:
         name: exporter
-        image: docker.io/kpetrem/mqtt-exporter:latest@sha256:dca3255f35310f6ceb80ed1de94eebd1fe9def7aacaec4107fe37cdaa9eb3be0
+        image: docker.io/kpetrem/mqtt-exporter:latest@sha256:20f9e517e9b6bca8e3babeedbcf1b716f76e09a1e809489a9903bda1fce75c86
         env:
           - name: LOG_LEVEL
             value: DEBUG
